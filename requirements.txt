@@ -1,0 +1,8 @@
+flask
+google-genai
+gunicorn
+requests
+SpeechRecognition
+pyttsx3
+pyautogui
+pyaudio
